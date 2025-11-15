@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+}
+
+#image {
+  width: 80%;
+  max-width: 700px;
+  height: 350px;
+  border: 2px solid #333;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.2;
+  background-color: #eee;
+  color: #111;
+}
+
+#gallery {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  width: 150px;
+  text-align: center;
+  cursor: pointer;
+  outline: none; /* on gère le focus avec :focus */
+}
+
+.gallery-item:focus {
+  box-shadow: 0 0 0 3px rgba(0, 120, 212, 0.5);
+}
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

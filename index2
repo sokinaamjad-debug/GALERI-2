@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GALERI — Galerie photo interactive et accessible</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>GALERI — Galerie photo</h1>
+    <p>Survolez, focus ou utilisez le clavier pour afficher un aperçu des images.</p>
+  </header>
+
+  <main>
+    <section id="preview-section" aria-label="Aperçu">
+      <div id="image" role="img" aria-live="polite">
+        Hover over an image below to display here.
+      </div>
+    </section>
+
+    <section id="gallery" aria-label="Galerie d'images">
+      <!-- Chaque figure a la classe gallery-item. Les tabindex seront ajoutés automatiquement par JS -->
+      <figure class="gallery-item">
+        <img src="images/img1.jpg" alt="Vue du lever de soleil sur la mer" />
+        <figcaption>Lever de soleil</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/img2.jpg" alt="Montagne enneigée vue de loin" />
+        <figcaption>Montagne enneigée</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/img3.jpg" alt="Forêt verte au printemps" />
+        <figcaption>Forêt</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/img4.jpg" alt="Ruelle de vieille ville pavée" />
+        <figcaption>Vieux quartier</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/img5.jpg" alt="Portrait d'une personne souriante" />
+        <figcaption>Portrait</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/img6.jpg" alt="Plantes en pot sur un balcon" />
+        <figcaption>Balcon</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
